@@ -2910,24 +2910,568 @@ export const SPARK_LEVEL2_QUESTIONS: IC3Question[] = [
     ],
     correctKeys: ["D"]
   },
+  // Dữ liệu câu hỏi Spark Level 2 — OT3 (id: "spark-l2-ot3-01" -> "spark-l2-ot3-36", levelId: "spark-level-2", program: "spark", subsetId: "OT3")
+
   {
     id: "spark-l2-ot3-01",
     levelId: "spark-level-2",
     program: "spark",
     subsetId: "OT3",
     questionNumber: 1,
-    order: 9,
     type: "multiple_choice",
-    text: "Khi chèn tranh ảnh vào văn bản Word, em vào thẻ (Tab) nào trên thanh ruy-băng (Ribbon)?",
+    text: "Em hãy cho biết, tùy chọn nào sau đây có thể được thực hiện trong thẻ Animation của PowerPoint? (Chọn 2)",
     options: [
-      { key: "A", text: "Insert" },
-      { key: "B", text: "Home" },
-      { key: "C", text: "View" },
-      { key: "D", text: "File" }
+      { key: "A", text: "Nhập hiệu ứng hoạt hình từ các chương trình khác" },
+      { key: "B", text: "Thay đổi thời gian khi phát hiệu ứng hoạt hình (Animations)" },
+      { key: "C", text: "Thay đổi thứ tự của các hiệu ứng hoạt hình phát đầu tiên trên một Slide" },
+      { key: "D", text: "Tạo tùy chỉnh hiệu ứng hoạt hình (Animations) từ các tập tin (Files) trên máy tính" }
     ],
-    correctKeys: ["A"],
-    correctAnswerText: "A. Insert",
-    explanation: "Thẻ Insert (Chèn) chứa các nút lệnh để chèn hình ảnh (Pictures), hình khối (Shapes), bảng biểu (Table) và chữ nghệ thuật."
+    correctKeys: ["B", "C"]
+  },
+  {
+    id: "spark-l2-ot3-02",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 2,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, tùy chọn nào sau đây được dùng để biểu diễn tiêu đề dòng trong Excel?",
+    options: [
+      { key: "A", text: "Màu sắc (Colors)" },
+      { key: "B", text: "Con số (Numbers)" },
+      { key: "C", text: "Số La Mã (Roman numerals)" },
+      { key: "D", text: "Kí tự (Letters)" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-03",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 3,
+    type: "multiple_choice",
+    text: "Khi em chia sẻ tài liệu trực tuyến với ai đó, em quyết định những quyền mà người đó có. Em hãy cho biết, quyền nào cho phép ai đó xem tài liệu nhưng không được thực hiện thay đổi đối với tài liệu?",
+    options: [
+      { key: "A", text: "Chỉnh sửa tài liệu (Edit document)" },
+      { key: "B", text: "Xem tài liệu (View document)" },
+      { key: "C", text: "Sao chép tài liệu (Copy document)" },
+      { key: "D", text: "Tạo nhận xét (Make comments)" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-04",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 4,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, thẻ nào trong các tùy chọn sau có thể chứa các tùy chọn trình chiếu?",
+    options: [
+      { key: "A", text: "Review" },
+      { key: "B", text: "Slide Show" },
+      { key: "C", text: "File" },
+      { key: "D", text: "Home" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-05",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 5,
+    type: "multiple_choice",
+    text: "Trong chương trình Microsoft Word, khi một hình ảnh được chọn, các Handle nhỏ xuất hiện xung quanh đường viền của hình ảnh. Em hãy cho biết, chức năng của các Handle là gì?",
+    options: [
+      { key: "A", text: "Thêm các kiểu dáng (Style) cho hình ảnh" },
+      { key: "B", text: "Thay đổi kích thước hình ảnh" },
+      { key: "C", text: "Cắt (Crop) hình ảnh" },
+      { key: "D", text: "Thêm đường viền (Border) cho hình ảnh" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-06",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 6,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, văn bản được thêm vào bảng (Table) trong tài liệu Word như thế nào?",
+    options: [
+      { key: "A", text: "Văn bản được chèn qua thẻ Insert" },
+      { key: "B", text: "Văn bản không khả dụng cho bảng trong tài liệu Word" },
+      { key: "C", text: "Văn bản được nhập tự động" },
+      { key: "D", text: "Văn bản được nhập thủ công khi người dùng nhấp chuột vào ô và bắt đầu nhập" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "spark-l2-ot3-07",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 7,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, trong MS Word, tùy chọn nào cho biết lỗi chính tả?",
+    options: [
+      { key: "A", text: "Một đường lượn sóng màu xanh" },
+      { key: "B", text: "Một vòng tròn màu đỏ" },
+      { key: "C", text: "Một đường lượn sóng màu đỏ" },
+      { key: "D", text: "Một vòng tròn màu xanh lam" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "spark-l2-ot3-08",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 8,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, tính năng nào được sử dụng với tính năng Find, sẽ thay thế văn bản sau khi nó được tìm thấy?",
+    options: [
+      { key: "A", text: "Thay thế (Replace)" },
+      { key: "B", text: "Thay thế (Substitute)" },
+      { key: "C", text: "Thay đổi (Change)" },
+      { key: "D", text: "Thu hồi (Retrieve)" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-09",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 9,
+    type: "multiple_choice",
+    text: "Điều gì có nghĩa là kiếm tiền cho chủ sở hữu trang web khi bạn tìm kiếm trực tuyến?",
+    options: [
+      { key: "A", text: "Quảng cáo (Ads)" },
+      { key: "B", text: "Tin nhắn trong ứng dụng (In-app messages)" },
+      { key: "C", text: "Kết quả tìm kiếm" },
+      { key: "D", text: "Từ đồng nghĩa (Synonyms)" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-10",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 10,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, trong các tùy chọn sau, tùy chọn nào là tính năng tìm kiếm cho phép em tìm kiếm các từ dựa trên các mẫu và trình tự cụ thể?",
+    options: [
+      { key: "A", text: "Undo" },
+      { key: "B", text: "Replace" },
+      { key: "C", text: "Wildcard characters (Ký tự đại diện)" },
+      { key: "D", text: "Go To" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "spark-l2-ot3-11",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 11,
+    type: "multiple_choice",
+    text: "Bạn định trả lời vào một bài đăng trên diễn đàn mạng hỏi về những sở thích cá nhân của mọi người. Bạn nên phản hồi như thế nào cho phù hợp?",
+    options: [
+      { key: "A", text: "Tôi thu thập tem. Hãy cho tôi biết bạn sống ở đâu, tôi sẽ đến tận nhà và cho bạn xem bộ sưu tập tem của tôi" },
+      { key: "B", text: "TÔI THÍCH CHƠI ĐIỆN TỬ VỚI BẠN MÌNH! CHÚNG TÔI CHƠI KHI LÀM XONG BÀI TẬP!" },
+      { key: "C", text: "Tôi thích chơi bóng chày với bạn sau giờ học. Có thể tôi sẽ tham gia đội tuyển khu vực địa phương mùa tới" },
+      { key: "D", text: "Thu thập đồng xu là sở thích của tôi. John Doe thu thập tem, anh ta sống trên con phố lớn trong khu. Bạn có muốn tôi kể ra những đồng xu đáng giá mà John có không?" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "spark-l2-ot3-12",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 12,
+    type: "multiple_choice",
+    text: "Như thế nào là cách giao tiếp thích hợp trên môi trường kỹ thuật số?",
+    options: [
+      { key: "A", text: "Dùng lời lẽ quan tâm, hòa nhã trên ứng dụng nhắn tin" },
+      { key: "B", text: "Trả lời email của giáo viên và gọi thầy/cô bằng tên trêu chọc theo kiểu ác ý" },
+      { key: "C", text: "Dùng toàn chữ IN HOA để trả lời tin nhắn" },
+      { key: "D", text: "Chia sẻ địa chỉ của bạn trên mạng xã hội" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-13",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 13,
+    type: "yes_no",
+    text: "Với mỗi ví dụ, hãy chọn Có nếu đó là ví dụ về kỹ năng hành xử đúng mực hoặc Không nếu không phải.",
+    statements: [
+      { text: "Một người bạn rất biết lắng nghe và cố gắng thấu hiểu cảm xúc của người khác", correct: "True" },
+      { text: "Một thầy/cô không trả lời email sau vài tháng", correct: "False" },
+      { text: "Một học sinh cư xử tốt bụng với mọi người khi ở trước mặt, nhưng nói những điều sai sự thật và làm người khác tổn thương trên mạng", correct: "False" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-14",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 14,
+    type: "matching",
+    text: "Hãy di chuyển từng ví dụ về nội dung trực tuyến từ danh sách ở bên phải sang mục đích tương ứng ở bên trái.",
+    pairs: [
+      { left: "Giải trí", right: "Trò chơi trực tuyến" },
+      { left: "Giao tiếp", right: "Phần mềm/ứng dụng nhắn tin tức thời (Instant Message)" },
+      { left: "Cung cấp thông tin", right: "Trang hướng dẫn" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-15",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 15,
+    type: "yes_no",
+    text: "Với mỗi câu phát biểu về việc giao tiếp, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Đồng cảm là khả năng thấu hiểu và chia sẻ cảm xúc với người khác", correct: "True" },
+      { text: "Phép xã giao trên môi trường số là quy tắc ứng xử đúng đắn trên internet", correct: "True" },
+      { text: "Tôn trọng là khi bạn mong một việc gì đó xảy ra hai lần", correct: "False" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-16",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 16,
+    type: "yes_no",
+    text: "Với mỗi câu phát biểu về phép xã giao thích hợp trên mạng, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Rất dễ nhận ra và hiểu được cảm xúc qua tin nhắn kỹ thuật số", correct: "False" },
+      { text: "Viết toàn chữ IN HOA khi nhắn tin chỉ ra rằng người đó có cùng cách giao tiếp đúng đắn và thái độ hào hứng", correct: "False" },
+      { text: "Nhắn tin ngắn gọn và rõ ràng giúp người nhận hiểu được ý định của bạn", correct: "True" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-17",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 17,
+    type: "yes_no",
+    text: "Bạn là thành viên của một diễn đàn trực tuyến chuyên thảo luận về môn bóng chày. Có một người đăng lên bình luận sau: \"Tôi hiện sống ở New York, nhưng từng sống ở Florida được hơn 40 năm. Florida Pythons sẽ luôn là đội tôi yêu thích.\" Bạn quyết định trả lời bình luận này. Ở mỗi câu trả lời, hãy chọn Thích hợp hoặc Không thích hợp.",
+    statements: [
+      { text: "Có phải chú đã quá già để còn mê bóng chày không nhỉ? Bóng chày là môn cho người trẻ mà, thật đấy", correct: "False" },
+      { text: "Cháu có thể hiểu được sao chú lại thích đội Pythons. Nếu sống ở Florida, chắc cháu cũng sẽ rất yêu mến họ!", correct: "True" },
+      { text: "Pythons là một đội kém cỏi, ông chú thích chúng nó nên cũng cùng một giuộc, thế nhé!", correct: "False" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-18",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 18,
+    type: "yes_no",
+    text: "Với mỗi câu phát biểu, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Mục đích của video hài hước là để cung cấp thông tin", correct: "False" },
+      { text: "Mục đích của việc gửi email là để giao tiếp", correct: "True" },
+      { text: "Mục đích của các bài tin tức trên mạng là để giải trí", correct: "False" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-19",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 19,
+    type: "yes_no",
+    text: "Hoàn thành các câu dưới đây bằng cách lựa chọn đúng các tùy chọn.",
+    statements: [
+      { text: "Đối xử với người khác theo cách bạn muốn được đối xử là một ví dụ về cách giao tiếp [Tích cực]", correct: "True" },
+      { text: "Tôn trọng quyền riêng tư của người khác là một ví dụ về cách giao tiếp [Tích cực]", correct: "True" },
+      { text: "Dùng lời lẽ thô lỗ hoặc không thích hợp là một ví dụ về cách giao tiếp [Tiêu cực]", correct: "False" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-20",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Tập tin đính kèm email là gì?",
+    options: [
+      { key: "A", text: "Một cách để định dạng email" },
+      { key: "B", text: "Một tập tin được gửi kèm trong email" },
+      { key: "C", text: "Một đường liên kết trong email" },
+      { key: "D", text: "Một biểu tượng trong email" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-21",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 21,
+    type: "matching",
+    text: "Hãy di chuyển từng loại giao tiếp từ danh sách ở bên phải sang ví dụ phù hợp ở bên trái.",
+    pairs: [
+      { left: "Gửi bài tập đã hoàn thành với nhiều tài liệu đính kèm cho giáo viên", right: "Email" },
+      { left: "Trò chuyện (Chat) với bạn bè khi đang chơi điện tử", right: "Nhắn tin trong ứng dụng" },
+      { left: "Dùng điện thoại di động để cho ai đó biết là bạn sẽ đến muộn so với giờ đã hẹn", right: "Tin nhắn văn bản" },
+      { left: "Một buổi họp mặt trực tiếp (dạng Live) với một nhóm người thân hiện đang sống ở những nơi khác nhau trên thế giới", right: "Trò chuyện bằng video" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-22",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 22,
+    type: "yes_no",
+    text: "Với mỗi câu phát biểu về hoạt động giao tiếp trên môi trường số, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Phép xã giao trên môi trường số là bộ quy tắc giúp định hướng cách mọi người tương tác xã hội trên mạng", correct: "True" },
+      { text: "Vì bạn đang không giao tiếp mặt đối mặt nên tôn trọng là điều không cần thiết", correct: "False" },
+      { text: "Đồng cảm là khả năng thấu hiểu rằng phía sau thiết bị bên kia là một con người thật và có cảm xúc", correct: "True" },
+      { text: "Nên dùng danh sách có ký hiệu đầu hàng khi thứ tự các mục đóng vai trò quan trọng", correct: "False" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-23",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Bạn sắp đi một chuyến thực địa và giáo viên của bạn cần gửi giấy xin phép cho cả lớp. Thầy/Cô đó nên sử dụng phương pháp giao tiếp nào?",
+    options: [
+      { key: "A", text: "Email" },
+      { key: "B", text: "Gọi video" },
+      { key: "C", text: "Đăng lên mạng xã hội" },
+      { key: "D", text: "Gọi điện thoại" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-24",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, hai hành vi nào sau đây là ví dụ về nghi thức trực tuyến kém? (Chọn 2)",
+    options: [
+      { key: "A", text: "Đăng video chú mèo của em đang đuổi theo một chú cún trên YouTube" },
+      { key: "B", text: "Quảng bá sản phẩm mà em bán trong một nhóm Facebook không liên quan" },
+      { key: "C", text: "Tạo một hồ sơ chuyên nghiệp trên LinkedIn và một hồ sơ xã hội trên Facebook" },
+      { key: "D", text: "Gửi email với toàn bộ nội dung được viết bằng chữ in hoa. Mở nhiều tài khoản email" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "spark-l2-ot3-25",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, tùy chọn nào sau đây là ví dụ về nghi thức trực tuyến phù hợp? (Chọn 2)",
+    options: [
+      { key: "A", text: "Nếu em không đồng ý với bài đăng của ai đó, hãy trả lời rằng: Họ thật ngu ngốc và không nên tham gia thảo luận" },
+      { key: "B", text: "Tôn trọng người khác" },
+      { key: "C", text: "Sử dụng dấu câu và định dạng thích hợp" },
+      { key: "D", text: "Chỉ đăng biểu tượng cảm xúc thay vì lời nói" },
+      { key: "E", text: "Đăng bình luận châm biếm để người khác biết em hài hước" }
+    ],
+    correctKeys: ["B", "C"]
+  },
+  {
+    id: "spark-l2-ot3-26",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "Em kiểm tra tài khoản mạng xã hội của mình và thấy một vài bình luận gây tổn thương, mang tính đe dọa. Em hãy cho biết, em nên làm gì trong tình huống này?",
+    options: [
+      { key: "A", text: "Bỏ qua và tin mọi việc sẽ trôi qua" },
+      { key: "B", text: "Nhờ ai đó giúp đỡ" },
+      { key: "C", text: "Xóa bình luận đó để không ai nhìn thấy" },
+      { key: "D", text: "Đáp trả lại các bình luận ác ý đó" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-27",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Đâu là định nghĩa cho hành động \"điều hướng trên internet\"?",
+    options: [
+      { key: "A", text: "Gửi dữ liệu hoặc tập tin từ máy tính của bạn" },
+      { key: "B", text: "Cập nhật những gì đang được hiển thị" },
+      { key: "C", text: "Nhập và xem qua các tài nguyên" },
+      { key: "D", text: "Lưu URL để tham khảo trong tương lai" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "spark-l2-ot3-28",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, tùy chọn nào sau đây là ví dụ về nghi thức thích hợp trong một email?",
+    options: [
+      { key: "A", text: "Viết toàn bộ nội dung email trong dòng chủ đề" },
+      { key: "B", text: "Chỉ gửi một dòng văn bản trong mỗi email" },
+      { key: "C", text: "Hãy lịch sự và dành thời gian để viết đúng chính tả" },
+      { key: "D", text: "Viết các câu một cách rời rạc" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "spark-l2-ot3-29",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, tại sao phải cẩn thận với những gì được đăng trên internet?",
+    options: [
+      { key: "A", text: "Khi đăng một điều gì đó trên internet, thì sẽ không thể xóa hoàn toàn khỏi internet" },
+      { key: "B", text: "Tất cả những gì được đăng trên internet đều được mọi người tha thứ" },
+      { key: "C", text: "Không cần phải cẩn thận với những gì được đăng trên internet" },
+      { key: "D", text: " Tất cả người dùng trên internet thực hành nghi thức phù hợp" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-30",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, trong các tùy chọn sau, tùy chọn nào là lợi ích của việc lưu trữ tập tin trên đám mây trực tuyến? (Chọn 2)",
+    options: [
+      { key: "A", text: "Mọi người được chia sẻ tài liệu và đều có thể xem các thay đổi đã lưu" },
+      { key: "B", text: "Lưu trữ đám mây là một dịch vụ miễn phí" },
+      { key: "C", text: "Các tập tin có thể được truy cập bất cứ nơi nào bằng thiết bị có kết nối với internet" },
+      { key: "D", text: "Dữ liệu chỉ có thể được truy cập thông qua kết nối có dây" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "spark-l2-ot3-31",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 31,
+    type: "matching",
+    text: "Hãy di chuyển từng phương thức giao tiếp từ danh sách ở bên phải sang tình huống sử dụng tương ứng ở bên trái.",
+    pairs: [
+      { left: "Dùng cho những tin nhắn có nội dung dài và không cần phản hồi ngay", right: "Email" },
+      { left: "Dùng cho những tin nhắn ngắn, không trang trọng và cần phản hồi nhanh ngay cả khi người đó đang ở nhà", right: "Tin nhắn" },
+      { left: "Dùng để giao tiếp và tương tác qua lại tức thì", right: "Hội thảo truyền hình" }
+    ]
+  },
+  {
+    id: "spark-l2-ot3-32",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 32,
+    type: "multiple_choice",
+    text: "Bình duyệt (Peer review) là gì?",
+    options: [
+      { key: "A", text: "Kiểm tra công việc/sản phẩm mà một bạn học khác đã hoàn thành khi cộng tác chung" },
+      { key: "B", text: "Cho điểm các bạn học khác vào cuối dự án cộng tác, dựa trên mức độ công việc mà họ đã hoàn thành" },
+      { key: "C", text: "Đánh giá vai trò của bạn học trong nhóm ở mỗi giai đoạn làm bài tập" },
+      { key: "D", text: "Đảm bảo mỗi người trong nhóm đều đảm nhận trách nhiệm như nhau khi cộng tác trên mạng" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-33",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 33,
+    type: "multiple_choice",
+    text: "Câu nào là ví dụ về việc bình duyệt (Peer review)?",
+    options: [
+      { key: "A", text: "Đưa ra ý kiến của bạn về công việc/sản phẩm của từng người khác" },
+      { key: "B", text: "Nhận phản hồi từ bạn học trước khi xuất bản bài luận" },
+      { key: "C", text: "Nộp bài luận mà không hề sửa hoặc điều chỉnh" },
+      { key: "D", text: "Nhờ cha mẹ hoặc giáo viên đưa ra lời khuyên về bài viết của bạn" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "spark-l2-ot3-34",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 34,
+    type: "multiple_choice",
+    text: "Đâu là ba yếu tố cốt yếu để cộng tác thành công? (Chọn 3)",
+    options: [
+      { key: "A", text: "Mọi người có chung niềm tin" },
+      { key: "B", text: "Cả nhóm đã từng làm việc với nhau trước đây" },
+      { key: "C", text: "Cả nhóm đều là bạn bè của nhau" },
+      { key: "D", text: "Tập trung hoàn thành nhiệm vụ" },
+      { key: "E", text: "Lắng nghe và tham gia đóng góp" },
+      { key: "F", text: "Mục tiêu và kỳ vọng rõ ràng" }
+    ],
+    correctKeys: ["D", "E", "F"]
+  },
+  {
+    id: "spark-l2-ot3-35",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 35,
+    type: "multiple_choice",
+    text: "Học sinh viết bài luận trên lớp rồi chia sẻ với nhau trên mạng để sửa và gửi bình luận. Quy trình này được gọi là gì?",
+    options: [
+      { key: "A", text: "Bình duyệt (Peer review)" },
+      { key: "B", text: "Công dân kỹ thuật số" },
+      { key: "C", text: "Giao tiếp tiêu cực" },
+      { key: "D", text: "Dữ liệu cá nhân" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "spark-l2-ot3-36",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT3",
+    questionNumber: 36,
+    type: "multiple_choice",
+    text: "Kích cỡ tập tin của tài liệu em đang làm việc quá lớn. Em hãy cho biết, tùy chọn nào sau đây là cách em có thể giảm kích thước của tập tin?",
+    options: [
+      { key: "A", text: "Ẩn tất cả các đánh dấu (Markup) trên tài liệu" },
+      { key: "B", text: "Nén ảnh (Compress the pictures) trong tài liệu" },
+      { key: "C", text: "Hạn chế chỉnh sửa (Restrict Editing) trên tài liệu" },
+      { key: "D", text: "Lưu tài liệu dưới dạng tài liệu hỗ trợ Macro" }
+    ],
+    correctKeys: ["B"]
   },
   {
     id: "spark-l2-gm1-01",
