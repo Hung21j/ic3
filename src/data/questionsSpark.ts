@@ -3070,7 +3070,7 @@ export const SPARK_LEVEL2_QUESTIONS: IC3Question[] = [
       { key: "C", text: "Wildcard characters (Ký tự đại diện)" },
       { key: "D", text: "Go To" }
     ],
-    correctKeys: ["C"]
+    correctKeys: ["D"]
   },
   {
     id: "spark-l2-ot3-11",
